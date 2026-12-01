@@ -12,6 +12,10 @@
 
 ## 在 CREAO 開課
 
+想直接安裝課程助理，可以開啟 [CREAO 公開模板](https://agent.creao.ai/install/7246560a-3609-4962-810a-9301af407c50?version=3434ece9-c0a8-4b95-8de6-2409c0b33ebc)，登入後安裝到自己的帳號。
+
+若想匯入技能原文，也可以照下列方式操作。
+
 1. 在 CREAO 開啟 **Skills（技能）**，選 **Install from GitHub**。
 2. 貼上這個公開專案的網址，完成安裝後啟用 `google-workspace-classroom-v2`。
 3. 開新對話，輸入 **「開課，我是完全新手」**。也可以輸入 **「課程表」** 或 **「開始實戰」**。
